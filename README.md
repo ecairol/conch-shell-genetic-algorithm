@@ -9,7 +9,7 @@ A triangle represents a conch shell. A population of random "snails" evolves unt
 
 ---
 
-> **There is a new version.** In the new demo, there are more genes, and you can even draw the shell and hermit crabs evolve to fit it: [Hermit crab evolution](hermit-crab-genetic-algorithm)
+> **There is a new version.** In the new demo, there are more genes, and you can even draw the shell and hermit crabs evolve to fit it: [Hermit Crab Evolution](https://github.com/ecairol/hermit-crab-genetic-algorithm)
 
 ---
 
